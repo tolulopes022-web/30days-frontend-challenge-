@@ -4,3 +4,27 @@ body{
     color: blueviolet;
     margin: 40px;
 }
+h1 {
+  color: darkblue;
+  text-align: center;
+}
+
+.subtitle {
+  text-align: center;
+  color: gray;
+  font-size: 20px;
+}
+
+h2 {
+  color: darkblue;
+  border-bottom: 2px solid darkblue;
+}
+
+#contact {
+  font-weight: bold;
+}
+
+
+
+
+
