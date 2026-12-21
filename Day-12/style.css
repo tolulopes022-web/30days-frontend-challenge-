@@ -1,0 +1,67 @@
+:root {
+  --main: #1758b7;
+  --accent: teal;
+  --dark: rgb(23, 35, 55);
+  --light: hsl(215, 78%, 96%);
+  --white: #ffffff;
+}
+
+body {
+  background-color: var(--light);
+  color: var(--dark);
+  font-family: "Inter", sans-serif;
+  line-height: 1.6;
+}
+
+h1, h2 {
+  font-family: "Poppins", sans-serif;
+  letter-spacing: 1px;
+}
+
+h1 {
+  color: var(--white);
+  text-align: center;
+  text-transform: uppercase;
+}
+
+h2 {
+  color: var(--main);
+  text-transform: uppercase;
+}
+
+.subtitle {
+  color: var(--white);
+  text-align: center;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+
+
+.hero {
+  background-image: linear-gradient(rgba(23, 88, 183, 0.85), rgba(0, 128, 128, 0.85)), url("https://picsum.photos/1200/500");
+  background-size: cover;
+  background-position: center;
+  padding: 60px 20px;
+  margin-bottom: 30px;
+}
+
+
+  body {
+  margin: 0;
+}
+
+body > h2,
+body > p,
+body > ul {
+  margin-left: 24px;
+  margin-right: 24px;
+}
+
+
+a {
+  color: var(--accent);
+  font-weight: 700;
+}
+
