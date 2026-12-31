@@ -1,0 +1,179 @@
+:root {
+  --primary: #1758b7;
+  --accent: #ff6d52;
+  --text: #1a1a1a;
+  --bg: #ffffff;
+  --font: Arial, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font);
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+img, video {
+  max-width: 100%;
+  height: auto;
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  background: #222;
+  color: white;
+  text-align: center;
+}
+
+.navbar ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  list-style: none;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 300px;
+  padding: 40px 20px;
+  background: #f4f4f4;
+  text-align: center;
+}
+
+main {
+  padding: 20px;
+}
+
+h2 {
+  margin: 25px 0 15px;
+}
+
+.services {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px 0;
+}
+
+.card {
+  flex: 1;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.btn {
+  background-color: var(--primary);
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn:hover {
+  background-color: var(--accent);
+}
+
+.btn:focus-visible {
+  outline: 3px solid orange;
+  outline-offset: 3px;
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+section {
+  margin-bottom: 30px;
+}
+
+figure {
+  text-align: center;
+  margin: 15px 0;
+}
+
+figure img {
+  width: 200px;
+  border-radius: 50%;
+}
+
+figcaption {
+  color: #555;
+  margin-top: 8px;
+}
+
+main ul, main ol {
+  padding-left: 25px;
+  margin-bottom: 15px;
+}
+
+audio, video {
+  display: block;
+  margin: 15px 0;
+  max-width: 100%;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+}
+
+@media (min-width: 768px) {
+  header {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+
+  .navbar ul {
+    flex-direction: row;
+    gap: 20px;
+  }
+
+  .services {
+    flex-direction: row;
+    padding: 40px;
+  }
+}
+
+@media (min-width: 1024px) {
+  body {
+    font-size: 18px;
+  }
+
+  main {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .hero {
+    min-height: 400px;
+  }
+}
